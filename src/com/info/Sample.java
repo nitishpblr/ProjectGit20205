@@ -10,4 +10,12 @@ public class Sample {
 		System.out.println("sub");
 	}
 
+	public void tamilnadu() {
+		System.out.println("TN");
+	}
+
+	public void kerala() {
+		System.out.println("kerala");
+	}
+
 }
