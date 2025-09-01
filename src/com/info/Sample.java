@@ -18,4 +18,12 @@ public class Sample {
 		System.out.println("m2");
 	}
 
+	public void tamilnadu() {
+		System.out.println("TN");
+	}
+
+	public void kerala() {
+		System.out.println("kerala");
+	}
+
 }
